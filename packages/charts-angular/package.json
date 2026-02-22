@@ -14,8 +14,8 @@
   },
   "author": "Visa Data Experience Team",
   "peerDependencies": {
-    "@angular/common": "^17.3.10",
-    "@angular/core": "^17.3.10"
+    "@angular/common": "^19.2.16",
+    "@angular/core": "^21.1.5"
   },
   "private": true,
   "scripts": {
@@ -30,8 +30,8 @@
     "lint": "ng lint"
   },
   "dependencies": {
-    "@angular/common": "^17.3.10",
-    "@angular/core": "^17.3.10",
+    "@angular/common": "^19.2.16",
+    "@angular/core": "^21.1.5",
     "@visa/charts": "^8.0.1",
     "@visa/charts-types": "^0.6.5",
     "rxjs": "^7.8.1",
@@ -41,7 +41,7 @@
   "devDependencies": {
     "@angular-devkit/build-angular": "^17.3.10",
     "@angular-eslint/eslint-plugin-template": "^17.5.2",
-    "@angular/compiler": "^17.3.10",
+    "@angular/compiler": "^19.2.18",
     "@angular/compiler-cli": "^17.3.10",
     "@angular/platform-browser": "^17.3.10",
     "@angular/platform-browser-dynamic": "^17.3.10",
