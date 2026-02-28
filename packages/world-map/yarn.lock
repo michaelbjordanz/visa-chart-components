@@ -9,34 +9,34 @@
   dependencies:
     regenerator-runtime "^0.14.0"
 
-"@visa/charts-types@^0.6.4":
-  version "0.6.4"
-  resolved "https://registry.npmjs.org/@visa/charts-types/-/charts-types-0.6.4.tgz#1861bd842b9666f0d49860f80009d4e1e6f6c7fb"
-  integrity sha512-7zjDfHgc8LkDptc1BSL8vRIElKpxA0qxspeEiEbOlgdPt1zji3ihhdak/qemnQDP563B6tVH8aQ4EL9ls/2pgg==
+"@visa/charts-types@^0.6.5":
+  version "0.6.5"
+  resolved "https://registry.yarnpkg.com/@visa/charts-types/-/charts-types-0.6.5.tgz#5eedaf8076e0eb1d2723fc05fa6edbd9ef7637fb"
+  integrity sha512-3G2DDeIknVPIu39dnpgL/lrnSMfhqRJgI/D1NAngRzDqvbP6yJinYjiaV5VcM9YewtFU29C3UoaYZ7AwEVRoNQ==
 
-"@visa/keyboard-instructions@^2.0.0":
-  version "2.0.0"
-  resolved "https://registry.npmjs.org/@visa/keyboard-instructions/-/keyboard-instructions-2.0.0.tgz#95750310532cf11ace3d52d283fd646ba1dd95c4"
-  integrity sha512-8BqCKV3Xl9KhhIx1ixojlWaNtGDrD5+gBadSYjoUYH90hfPL6ie09ZtL/asSYW/YIVb7GOujlDK1Ptnl9Cv9+w==
+"@visa/keyboard-instructions@^2.0.1":
+  version "2.0.1"
+  resolved "https://registry.yarnpkg.com/@visa/keyboard-instructions/-/keyboard-instructions-2.0.1.tgz#0bea7098009f477e3a03a74afc6c2ac821e1fa2a"
+  integrity sha512-AR5wX42wlXkiAQTUYovbuq0QHOUZR5PTmce7ViDwHYx8M8BsJEQDOFqbmjzIfoxM+mzF+KRlFFJeda6FLDDcIA==
   dependencies:
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/visa-charts-utils" "^5.4.1"
 
-"@visa/visa-charts-data-table@^3.0.0":
-  version "3.0.0"
-  resolved "https://registry.npmjs.org/@visa/visa-charts-data-table/-/visa-charts-data-table-3.0.0.tgz#04433e068100108b0317d8bd2420506c25c85cf2"
-  integrity sha512-kjX/yxrDP4a82s3A1UrHjHSFfDG4Mfi3hTuf1+U5qL63y0Z7iePw93Ysy7+ZiJVEtbB375fvJRhWtQ3o9GSFbQ==
+"@visa/visa-charts-data-table@^3.0.1":
+  version "3.0.1"
+  resolved "https://registry.yarnpkg.com/@visa/visa-charts-data-table/-/visa-charts-data-table-3.0.1.tgz#4a7ac66043b178fc4a11eb0a26914956e35247f2"
+  integrity sha512-ueGX9+F+B5JoNxkR9gTGEyJ6it9hBvmIzIZ8bYua5FKKTOEysfeQQ2rtIGdTBAfCWc9EqFdh79hdKBZ1ZwIRnw==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.5"
+    "@visa/visa-charts-utils" "^5.4.1"
     d3-selection "^1.4.2"
 
-"@visa/visa-charts-utils-dev@^4.1.4":
-  version "4.1.4"
-  resolved "https://registry.npmjs.org/@visa/visa-charts-utils-dev/-/visa-charts-utils-dev-4.1.4.tgz#2258e629eae01a5e68f2807a2503ea498abb965e"
-  integrity sha512-EDawCgYyrFZk51mF0yD/pguPSCtJvunpXyI4YWj/TxctZOPX6szu9YNEfvy70KPlNXDs6Q9s7JdWcyxoBZWKQQ==
+"@visa/visa-charts-utils-dev@^4.1.5":
+  version "4.1.5"
+  resolved "https://registry.yarnpkg.com/@visa/visa-charts-utils-dev/-/visa-charts-utils-dev-4.1.5.tgz#725f9cd5b5431fe5dc8f13a60c23bd832981b6d0"
+  integrity sha512-LG7n0sTQkjBwcZ5vguz87EJ8dL20WhICnPpMnPvRzk3w4UMRCtgd7uc2FeN9HCqh5YgP4JnSW0R2irLJmHdrcw==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.5"
+    "@visa/visa-charts-utils" "^5.4.1"
     d3 "^4.13.0"
     d3-axis "^1.0.12"
     d3-color "^3.1.0"
@@ -49,10 +49,10 @@
     d3-time-format "^2.3.0"
     d3-transition "1.1.3"
 
-"@visa/visa-charts-utils@^5.4.0":
-  version "5.4.0"
-  resolved "https://registry.npmjs.org/@visa/visa-charts-utils/-/visa-charts-utils-5.4.0.tgz#f8435300cdaaf0484ec7caa7d1a74e428032fff9"
-  integrity sha512-m74MMV/ePQPMjW2ytvEl1F/pMF5T/1DmnzjHv7sfHCUHVzJEiYE0IrXmbG7uEOSZ4sva22uNvBoKX04UKo9c+g==
+"@visa/visa-charts-utils@^5.4.1":
+  version "5.4.1"
+  resolved "https://registry.yarnpkg.com/@visa/visa-charts-utils/-/visa-charts-utils-5.4.1.tgz#8020d50559bd36f462ea61ee09504cf7f4275064"
+  integrity sha512-vX+F38erQ+fUsRsz7oHSDSq3BFrKtO7ab9NHvNrZv/RKaF1ggvzL3HIUgUKUZzZG1aqlGHj5VjnCdIKXif4RjA==
   dependencies:
     d3 "^4.13.0"
     d3-axis "^1.0.12"
@@ -551,14 +551,14 @@ is-core-module@^2.13.0:
     hasown "^2.0.0"
 
 lodash-es@^4.17.11:
-  version "4.17.21"
-  resolved "https://registry.npmjs.org/lodash-es/-/lodash-es-4.17.21.tgz#43e626c46e6591b7750beb2b50117390c609e3ee"
-  integrity sha512-mKnC+QJ9pWVzv+C4/U3rRsHapFfHvQFoFB92e52xeyGMcX6/OlIl78je1u8vePzYZSkkogMPJ2yjxxsb89cxyw==
+  version "4.17.23"
+  resolved "https://registry.yarnpkg.com/lodash-es/-/lodash-es-4.17.23.tgz#58c4360fd1b5d33afc6c0bbd3d1149349b1138e0"
+  integrity sha512-kVI48u3PZr38HdYz98UmfPnXl2DXrpdctLrFLCd3kOx1xUkOmpFPx7gCWWM5MPkL/fD8zb+Ph0QzjGFs4+hHWg==
 
 lodash@^4.17.20:
-  version "4.17.21"
-  resolved "https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz#679591c564c3bffaae8454cf0b3df370c3d6911c"
-  integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+  version "4.17.23"
+  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.23.tgz#f113b0378386103be4f6893388c73d0bde7f2c5a"
+  integrity sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==
 
 path-parse@^1.0.7:
   version "1.0.7"
