@@ -108,26 +108,26 @@
   resolved "https://registry.npmjs.org/@types/scheduler/-/scheduler-0.16.8.tgz#ce5ace04cfeabe7ef87c0091e50752e36707deff"
   integrity sha512-WZLiwShhwLRmeV6zH+GkbOFT6Z6VklCItrDioxUnv+u4Ll+8vKeFySoFyK/0ctcRpOmwAicELfmys1sDc/Rw+A==
 
-"@visa/charts-react@^5.0.0":
-  version "4.2.0"
-  resolved "https://registry.npmjs.org/@visa/charts-react/-/charts-react-4.2.0.tgz#93925517938946bec0e94f550ead5e6276e57f68"
-  integrity sha512-fV0JLCileDMZGFNBFFgtIr08HGkZ4GQZ+3XJWE5O+G9YDoAiXqGBDnMTIANHVPkSWUyIt0I5FizZpX7zfkOZ9Q==
+"@visa/charts-react@^5.0.1":
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/@visa/charts-react/-/charts-react-5.1.0.tgz#7c87d0934f1005eafb8436fb87fd82ed687e47f9"
+  integrity sha512-HNz98HuZd0gTiFJ5mB/3CjBQhybbigxykq86Jl5AQnmARvNFLLgHawbEb7VqjKerjdC88sfcCcnr3bmEmhobFw==
   dependencies:
-    "@visa/charts" "^7.3.0"
-    "@visa/charts-types" "^0.6.3"
+    "@visa/charts" "^8.0.2"
+    "@visa/charts-types" "^0.6.6"
 
-"@visa/charts-types@^0.6.3":
-  version "0.6.4"
-  resolved "https://registry.npmjs.org/@visa/charts-types/-/charts-types-0.6.4.tgz#1861bd842b9666f0d49860f80009d4e1e6f6c7fb"
-  integrity sha512-7zjDfHgc8LkDptc1BSL8vRIElKpxA0qxspeEiEbOlgdPt1zji3ihhdak/qemnQDP563B6tVH8aQ4EL9ls/2pgg==
+"@visa/charts-types@^0.6.6":
+  version "0.6.6"
+  resolved "https://registry.yarnpkg.com/@visa/charts-types/-/charts-types-0.6.6.tgz#0b026249a149e120be68e149b39838a7f787e908"
+  integrity sha512-HdVlNOHWpXg5Ovz85oYCzkr/wQ4qfJbc8HqxV4WAaYrGzu0Pv4t5mJb6tC3x8mILUKdkgeUChVoxMFZktpL8Dw==
 
-"@visa/charts@^7.3.0":
-  version "7.3.0"
-  resolved "https://registry.npmjs.org/@visa/charts/-/charts-7.3.0.tgz#840ae0200fd5de61714bf9793ca3309fec1878ec"
-  integrity sha512-Uo2V7yjLAihWGKRDx2877pnDRjSPG0jnkJMcqZnLXyuAmWTXGe6J44pmhgRP6j86HwUH2eoI7TojrqD9UcXcQA==
+"@visa/charts@^8.0.2":
+  version "8.0.2"
+  resolved "https://registry.yarnpkg.com/@visa/charts/-/charts-8.0.2.tgz#80651d3c44ddede6690804fb20b706da8b9525c2"
+  integrity sha512-DLyNrYn8VYH+3cHByQzm4Sgdxopnc67e4SIV1ul00eO579fLdlnrP4PyEcYSx+/AZTY+nFL/5yfmvtvs83idzQ==
   dependencies:
-    "@visa/charts-types" "^0.6.3"
-    d3-array "^1.2.4"
+    "@visa/charts-types" "^0.6.6"
+    d3-array "^3.2.4"
     d3-collection "^1.0.7"
     d3-color "^3.1.0"
     d3-geo "^1.12.1"
@@ -507,7 +507,7 @@ csstype@^3.0.2:
   resolved "https://registry.npmjs.org/csstype/-/csstype-3.1.3.tgz#d80ff294d114fb0e6ac500fbf85b60137d7eff81"
   integrity sha512-M1uQkMl8rQK/szD0LNhtqxIPLpimGm8sOBwU7lLnCpSbTyY3yeU1Vc7l4KT5zT4s/yOxHH5O7tIuuLOCnLADRw==
 
-d3-array@1, d3-array@^1.2.0, d3-array@^1.2.4:
+d3-array@1, d3-array@^1.2.0:
   version "1.2.4"
   resolved "https://registry.npmjs.org/d3-array/-/d3-array-1.2.4.tgz#635ce4d5eea759f6f605863dbcfc30edc737f71f"
   integrity sha512-KHW6M86R+FUPYGb3R5XiYjXPq7VzwxZ22buHhAEVG5ztoEcZZMLov530mmccaqA1GghZArjQV46fuc8kUqhhHw==
@@ -1196,9 +1196,9 @@ picocolors@^1.0.0:
   integrity sha512-1fygroTLlHu66zi26VoTDv8yRgm0Fccecssto+MhsZ0D/DGW2sm8E8AjW7NU5VVTRt5GxbeZ5qBuJr+HyLYkjQ==
 
 picomatch@^2.3.1:
-  version "2.3.1"
-  resolved "https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz#3ba3833733646d9d3e4995946c1365a67fb07a42"
-  integrity sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==
+  version "2.3.2"
+  resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-2.3.2.tgz#5a942915e26b372dc0f0e6753149a16e6b1c5601"
+  integrity sha512-V7+vQEJ06Z+c5tSye8S+nHUfI51xoXIXjHQ99cQtKUkQqqO1kO/KCJUfZXuB47h/YBlDhah2H3hdUGXn8ie0oA==
 
 pkg-dir@^4.1.0, pkg-dir@^4.2.0:
   version "4.2.0"
