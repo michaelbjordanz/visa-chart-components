@@ -2,25 +2,30 @@
 # yarn lockfile v1
 
 
-"@babel/runtime@^7.10.5", "@babel/runtime@^7.22.5":
+"@babel/runtime@^7.10.5":
   version "7.26.0"
   resolved "https://registry.npmjs.org/@babel/runtime/-/runtime-7.26.0.tgz#8600c2f595f277c60815256418b85356a65173c1"
   integrity sha512-FDSOghenHTiToteC/QRlv2q3DhPZ/oOXTBoirfWNx1Cx3TMVcGWQtMMmQcSvb/JjpNeGzx8Pq/b4fKEJuWm1sw==
   dependencies:
     regenerator-runtime "^0.14.0"
 
-"@visa/charts-types@^0.6.4":
-  version "0.6.4"
-  resolved "https://registry.npmjs.org/@visa/charts-types/-/charts-types-0.6.4.tgz#1861bd842b9666f0d49860f80009d4e1e6f6c7fb"
-  integrity sha512-7zjDfHgc8LkDptc1BSL8vRIElKpxA0qxspeEiEbOlgdPt1zji3ihhdak/qemnQDP563B6tVH8aQ4EL9ls/2pgg==
+"@babel/runtime@^7.27.6":
+  version "7.29.2"
+  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.2.tgz#9a6e2d05f4b6692e1801cd4fb176ad823930ed5e"
+  integrity sha512-JiDShH45zKHWyGe4ZNVRrCjBz8Nh9TMmZG1kh4QTK8hCBTWBi8Da+i7s1fJw7/lYpM4ccepSNfqzZ/QvABBi5g==
 
-"@visa/visa-charts-utils-dev@^4.1.4":
-  version "4.1.4"
-  resolved "https://registry.npmjs.org/@visa/visa-charts-utils-dev/-/visa-charts-utils-dev-4.1.4.tgz#2258e629eae01a5e68f2807a2503ea498abb965e"
-  integrity sha512-EDawCgYyrFZk51mF0yD/pguPSCtJvunpXyI4YWj/TxctZOPX6szu9YNEfvy70KPlNXDs6Q9s7JdWcyxoBZWKQQ==
+"@visa/charts-types@^0.6.5", "@visa/charts-types@^0.6.6":
+  version "0.6.6"
+  resolved "https://registry.yarnpkg.com/@visa/charts-types/-/charts-types-0.6.6.tgz#0b026249a149e120be68e149b39838a7f787e908"
+  integrity sha512-HdVlNOHWpXg5Ovz85oYCzkr/wQ4qfJbc8HqxV4WAaYrGzu0Pv4t5mJb6tC3x8mILUKdkgeUChVoxMFZktpL8Dw==
+
+"@visa/visa-charts-utils-dev@^4.1.5":
+  version "4.1.6"
+  resolved "https://registry.yarnpkg.com/@visa/visa-charts-utils-dev/-/visa-charts-utils-dev-4.1.6.tgz#3d03e1680a2ce3c0937f4c2bc069d24fb850f368"
+  integrity sha512-0rHn8+ATP2mpLVo+QMorBRTOVYJSQ6nMCKR9fHjYlt3d4dDJvozkVhQFxZX7akddwv7TeWeMXruLYGqZ6bATDA==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3 "^4.13.0"
     d3-axis "^1.0.12"
     d3-color "^3.1.0"
@@ -33,10 +38,10 @@
     d3-time-format "^2.3.0"
     d3-transition "1.1.3"
 
-"@visa/visa-charts-utils@^5.4.0":
-  version "5.4.0"
-  resolved "https://registry.npmjs.org/@visa/visa-charts-utils/-/visa-charts-utils-5.4.0.tgz#f8435300cdaaf0484ec7caa7d1a74e428032fff9"
-  integrity sha512-m74MMV/ePQPMjW2ytvEl1F/pMF5T/1DmnzjHv7sfHCUHVzJEiYE0IrXmbG7uEOSZ4sva22uNvBoKX04UKo9c+g==
+"@visa/visa-charts-utils@^5.4.1", "@visa/visa-charts-utils@^5.5.0":
+  version "5.5.0"
+  resolved "https://registry.yarnpkg.com/@visa/visa-charts-utils/-/visa-charts-utils-5.5.0.tgz#2b785554e76cc3f7ad5b94f0fd508a5391869825"
+  integrity sha512-6tVpSjVHY30QePk9llsVpVpnij1hxNqWpqpoxIQk/JdYlJKE0OR0pUeupMkhS/sChWkv6o+KvsI5ZEjla/1fog==
   dependencies:
     d3 "^4.13.0"
     d3-axis "^1.0.12"
@@ -50,7 +55,7 @@
     d3-time-format "^2.3.0"
     d3-transition "1.1.3"
     deep-keys "^0.5.0"
-    i18next "23.5.1"
+    i18next "25.3.4"
     vega-canvas "1.2.6"
     yup "^0.30.0"
 
@@ -479,12 +484,12 @@ deep-keys@^0.5.0:
   resolved "https://registry.npmjs.org/deep-keys/-/deep-keys-0.5.0.tgz#2e619990c585993c7d522cb85b2f69ac6756448e"
   integrity sha512-/80a4+9lbLj1hRxG0ULtEOGtbM4hN/5u1Vu6kc6ZkYePUq+ZhtboRIsWTVKplc2ET1xY2FMVwhyt46w9vPf9Rg==
 
-i18next@23.5.1:
-  version "23.5.1"
-  resolved "https://registry.npmjs.org/i18next/-/i18next-23.5.1.tgz#7f7c35ffaa907618d9489f106d5006b09fbca3d3"
-  integrity sha512-JelYzcaCoFDaa+Ysbfz2JsGAKkrHiMG6S61+HLBUEIPaF40WMwW9hCPymlQGrP+wWawKxKPuSuD71WZscCsWHg==
+i18next@25.3.4:
+  version "25.3.4"
+  resolved "https://registry.yarnpkg.com/i18next/-/i18next-25.3.4.tgz#402ba1e72c1675679df962e47cff2cb1966a835c"
+  integrity sha512-AHklEYFLiRRxW1Cb6zE9lfnEtYvsydRC8nRS3RSKGX3zCqZ8nLZwMaUsrb80YuccPNv2RNokDL8LkTNnp+6mDw==
   dependencies:
-    "@babel/runtime" "^7.22.5"
+    "@babel/runtime" "^7.27.6"
 
 iconv-lite@0.4:
   version "0.4.24"
@@ -499,14 +504,14 @@ iconv-lite@0.4:
   integrity sha512-5Hh7Y1wQbvY5ooGgPbDaL5iYLAPzMTUrjMulskHLH6wnv/A+1q5rgEaiuqEjB+oxGXIVZs1FF+R/KPN3ZSQYYg==
 
 lodash-es@^4.17.11:
-  version "4.17.21"
-  resolved "https://registry.npmjs.org/lodash-es/-/lodash-es-4.17.21.tgz#43e626c46e6591b7750beb2b50117390c609e3ee"
-  integrity sha512-mKnC+QJ9pWVzv+C4/U3rRsHapFfHvQFoFB92e52xeyGMcX6/OlIl78je1u8vePzYZSkkogMPJ2yjxxsb89cxyw==
+  version "4.18.1"
+  resolved "https://registry.yarnpkg.com/lodash-es/-/lodash-es-4.18.1.tgz#b962eeb80d9d983a900bf342961fb7418ca10b1d"
+  integrity sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==
 
 lodash@^4.17.20:
-  version "4.17.21"
-  resolved "https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz#679591c564c3bffaae8454cf0b3df370c3d6911c"
-  integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+  version "4.18.1"
+  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.18.1.tgz#ff2b66c1f6326d59513de2407bf881439812771c"
+  integrity sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==
 
 property-expr@^2.0.4:
   version "2.0.6"

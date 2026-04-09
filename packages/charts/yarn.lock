@@ -2,12 +2,17 @@
 # yarn lockfile v1
 
 
-"@babel/runtime@^7.10.5", "@babel/runtime@^7.22.5":
+"@babel/runtime@^7.10.5":
   version "7.26.0"
   resolved "https://registry.npmjs.org/@babel/runtime/-/runtime-7.26.0.tgz#8600c2f595f277c60815256418b85356a65173c1"
   integrity sha512-FDSOghenHTiToteC/QRlv2q3DhPZ/oOXTBoirfWNx1Cx3TMVcGWQtMMmQcSvb/JjpNeGzx8Pq/b4fKEJuWm1sw==
   dependencies:
     regenerator-runtime "^0.14.0"
+
+"@babel/runtime@^7.27.6":
+  version "7.29.2"
+  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.2.tgz#9a6e2d05f4b6692e1801cd4fb176ad823930ed5e"
+  integrity sha512-JiDShH45zKHWyGe4ZNVRrCjBz8Nh9TMmZG1kh4QTK8hCBTWBi8Da+i7s1fJw7/lYpM4ccepSNfqzZ/QvABBi5g==
 
 "@isaacs/cliui@^8.0.2":
   version "8.0.2"
@@ -26,15 +31,15 @@
   resolved "https://registry.npmjs.org/@pkgjs/parseargs/-/parseargs-0.11.0.tgz#a77ea742fab25775145434eb1d2328cf5013ac33"
   integrity sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==
 
-"@visa/alluvial-diagram@^4.0.0":
-  version "4.0.0"
-  resolved "https://registry.npmjs.org/@visa/alluvial-diagram/-/alluvial-diagram-4.0.0.tgz#f06c321b2a2a17fb321e6e0f28f7454419291fd1"
-  integrity sha512-YRfsoR6ocDrfDpc4lgSc+RoGQMww7f18qwZUGjsfevxclHSlAXw67L0S/K0yAWn85aFFYl2VZUhFENW6h6+rhA==
+"@visa/alluvial-diagram@^4.0.1":
+  version "4.0.2"
+  resolved "https://registry.yarnpkg.com/@visa/alluvial-diagram/-/alluvial-diagram-4.0.2.tgz#336443067c4cb9808b6fca6a441a3ab94e0b7dcf"
+  integrity sha512-HkeKSQMB06XvKPEQFK3bO/K660uRjkFjwljs1X6bj/s2s/q2hgKqpGwc3LgN5zPHIBovEqqXR2ndRxDjUkQ03A==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-scale "^2.2.2"
     d3-selection "^1.4.2"
@@ -42,35 +47,35 @@
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/bar-chart@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.npmjs.org/@visa/bar-chart/-/bar-chart-7.0.0.tgz#d90a46aade8c0bbe9e36753eb986983210e46603"
-  integrity sha512-YirtmJYGkgtDak1NRLLzN5/4QyvBssXSttQOLjOTemO/DFMnKCbVRcFhhqo1A37ld8yMVKvd/l/CT+Fe+ubXOw==
+"@visa/bar-chart@^7.0.1":
+  version "7.0.2"
+  resolved "https://registry.yarnpkg.com/@visa/bar-chart/-/bar-chart-7.0.2.tgz#a95a4d4c365683340a7963e2fae3e8d6fa23499f"
+  integrity sha512-ZCJbcnqpd8NeUaagyh0PSuMybwQRg1dscG5vMmmAphOkreTvfCCtCCGQc6p1tVrHmsVevMSVif0Tc9bdcoi+ag==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-scale "^2.2.2"
     d3-selection "^1.4.2"
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/charts-types@^0.6.4":
-  version "0.6.4"
-  resolved "https://registry.npmjs.org/@visa/charts-types/-/charts-types-0.6.4.tgz#1861bd842b9666f0d49860f80009d4e1e6f6c7fb"
-  integrity sha512-7zjDfHgc8LkDptc1BSL8vRIElKpxA0qxspeEiEbOlgdPt1zji3ihhdak/qemnQDP563B6tVH8aQ4EL9ls/2pgg==
+"@visa/charts-types@^0.6.5", "@visa/charts-types@^0.6.6":
+  version "0.6.6"
+  resolved "https://registry.yarnpkg.com/@visa/charts-types/-/charts-types-0.6.6.tgz#0b026249a149e120be68e149b39838a7f787e908"
+  integrity sha512-HdVlNOHWpXg5Ovz85oYCzkr/wQ4qfJbc8HqxV4WAaYrGzu0Pv4t5mJb6tC3x8mILUKdkgeUChVoxMFZktpL8Dw==
 
-"@visa/circle-packing@^8.0.0":
-  version "8.0.0"
-  resolved "https://registry.npmjs.org/@visa/circle-packing/-/circle-packing-8.0.0.tgz#fb6110583cbdb2fe6da1dff464982c2bbe460ddb"
-  integrity sha512-P1icay3L8LITuPZgvhOSED+25FRuQi1CAwipZ/lIAp/H9LuBUnop6r2w6HHm/5Or6DgbQU3P8+DaQr9+VXkjxw==
+"@visa/circle-packing@^8.0.1":
+  version "8.1.0"
+  resolved "https://registry.yarnpkg.com/@visa/circle-packing/-/circle-packing-8.1.0.tgz#ed90dde0b1e5591426fa3dbe87a9e09413eafb8c"
+  integrity sha512-w29aqAZiygOi9ywcFV1CU6oRJfiyUlTbClGr/bfuPL+a+IfZh0CY9pzI2A43yY6QXvNouApSVvaopVin+C1mNw==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-hierarchy "^1.1.9"
     d3-scale "^2.2.2"
@@ -78,15 +83,15 @@
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/clustered-bar-chart@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.npmjs.org/@visa/clustered-bar-chart/-/clustered-bar-chart-7.0.0.tgz#55da0fc6287063809d5fc82176fc79ee1278b9b9"
-  integrity sha512-OO+G0g7g2cCb1Wb69Zo4GZzORlV+m4qJYxTTsjgNtF+V+vLZvdYk8aSpa08SStpLWdAKkuVq1Rc011PHopiSvA==
+"@visa/clustered-bar-chart@^7.0.1":
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/@visa/clustered-bar-chart/-/clustered-bar-chart-7.1.0.tgz#d6fddd5f444fb4de43d44ed9ee417143c15459b2"
+  integrity sha512-LiB6Sg1CLrAXqiyM0J/LBgamSLi1NIE7k22jlK+g8s/O5THd7TF7+TQ8ig96l2pxqpm+PBsBhD5C1IAXAJsaQQ==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-collection "^1.0.7"
     d3-scale "^2.2.2"
@@ -94,52 +99,52 @@
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/dumbbell-plot@^8.0.0":
-  version "8.0.0"
-  resolved "https://registry.npmjs.org/@visa/dumbbell-plot/-/dumbbell-plot-8.0.0.tgz#751f6debc0311eedd4233c3f9f447e79517a43da"
-  integrity sha512-3PhCI27y8aS7agBI1iThs1rfCxb0fDESITD28BI1WSY2bMNAXwNzvm0mHcWaMT8cNZwvknMdqygK9D8GSWsQnQ==
+"@visa/dumbbell-plot@^8.0.1":
+  version "8.0.2"
+  resolved "https://registry.yarnpkg.com/@visa/dumbbell-plot/-/dumbbell-plot-8.0.2.tgz#381f49e7fc1db440cb72e88e138582a1761b5296"
+  integrity sha512-DhrlVPCBmJNQMQAZ+KuS65teeza03qLq07D15LU90R78GTZVu4Z3BCA0duAQP/wpfkJvOYOOLSMFa8l7dFmfqQ==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-scale "^2.2.2"
     d3-selection "^1.4.2"
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/heat-map@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.npmjs.org/@visa/heat-map/-/heat-map-7.0.0.tgz#b0a0fc3bbef47cab1ce239832e72f89bf8f99f2d"
-  integrity sha512-Q4yVdGR8hRLqQN4EgaOaC80YBbK0nPbWP2XMyoeqDSmOPvRjTibsezvC4lD/B7mYVoNlUE1WuEVnCiIy61FkFQ==
+"@visa/heat-map@^7.0.1":
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/@visa/heat-map/-/heat-map-7.1.0.tgz#6a2ff55b95a2e90654b91970739310c03320bbd1"
+  integrity sha512-sy/57izaCnEe6xDuB5ob1GiNiH8Ma/xy0liOq8O156Sy+YdzL3bz6F/C3iODJ1ONMZvS7crIJcqZP4wsTnAprQ==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-scale "^2.2.2"
     d3-selection "^1.4.2"
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/keyboard-instructions@^2.0.0":
-  version "2.0.0"
-  resolved "https://registry.npmjs.org/@visa/keyboard-instructions/-/keyboard-instructions-2.0.0.tgz#95750310532cf11ace3d52d283fd646ba1dd95c4"
-  integrity sha512-8BqCKV3Xl9KhhIx1ixojlWaNtGDrD5+gBadSYjoUYH90hfPL6ie09ZtL/asSYW/YIVb7GOujlDK1Ptnl9Cv9+w==
+"@visa/keyboard-instructions@^2.0.1", "@visa/keyboard-instructions@^2.1.0":
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/@visa/keyboard-instructions/-/keyboard-instructions-2.1.0.tgz#13d1bcc82528ffbafd9dbe06d4a215300f10b989"
+  integrity sha512-Ga4eX7oQYqLiNDaUMzAlnY2vv+bYgFocGcyK6NnMFY5u3xKT4RpNQveQthZIUkn3RtGKJ2Sl3CZYXb4p7I6v6Q==
   dependencies:
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/visa-charts-utils" "^5.5.0"
 
-"@visa/line-chart@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.npmjs.org/@visa/line-chart/-/line-chart-7.0.0.tgz#1a309b58699bccd0a32dbed0ab2c45fa34cf3361"
-  integrity sha512-0zLG1qVg8Es4CEmw+tgQFw+QcHuH/C6kNKymXob50EutZzg5omJ7sh78aDUcTS81p+kBxruAD18ANNPy2EjlPw==
+"@visa/line-chart@^7.0.1":
+  version "7.0.2"
+  resolved "https://registry.yarnpkg.com/@visa/line-chart/-/line-chart-7.0.2.tgz#afb7db6b6b5856cdba12a81c2aa59a9b74fe7dfc"
+  integrity sha512-uG9yVmWKH5VAlrNjTqwXWSP3MC4Dbd4xDMal4aFutKO2qcDtiAE60waiTNljcGEYejuS5sgNXZwca64BkxB33A==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-collection "^1.0.7"
     d3-scale "^2.2.2"
@@ -150,15 +155,15 @@
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/parallel-plot@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.npmjs.org/@visa/parallel-plot/-/parallel-plot-7.0.0.tgz#d14b7ffcb014006a9cbe9323f1a286684b6160e6"
-  integrity sha512-Szmsi4BjEaDZGIDSxJ8FEnjua0azew07sq+/MfDAxvrLXjzjILV0V0ahkkIKci0JgJ7ilmbZh81QfEJVFWNRCA==
+"@visa/parallel-plot@^7.0.1":
+  version "7.0.2"
+  resolved "https://registry.yarnpkg.com/@visa/parallel-plot/-/parallel-plot-7.0.2.tgz#1e5f29b13760b333efe5fc388ea715438e6373ea"
+  integrity sha512-GT/8h7G9bBnKcKLXPuYgxFXV6gP1rRmvkFQyTM14YXrKLRT1xQ5d1zay097HzefHSYpyl7HQ3Acw0WdZYeaanQ==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-collection "^1.0.7"
     d3-scale "^2.2.2"
@@ -168,30 +173,30 @@
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/pie-chart@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.npmjs.org/@visa/pie-chart/-/pie-chart-7.0.0.tgz#29e92fbe7e0d6e2c06c588e4fb435e8b94ca2a3a"
-  integrity sha512-DsfSYcL/uPm3i5n+HKrOPKaR+9zyXxHja4bxlRooEJxpZD4Nv7p8QlYBqQCcrWmHBSHUH5i0GhFFaPkY7kkVMA==
+"@visa/pie-chart@^7.0.1":
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/@visa/pie-chart/-/pie-chart-7.1.0.tgz#a48e1a71694a8bce958d5a0188cd0c512eb20017"
+  integrity sha512-2LiVOuSx2s6KSo/c8svhc2TfMU8wURIDYDNB+rdbyy08CskbmHhaPs8mfuf8H6MHijlClyFg8Zg+U45p2FMrLQ==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-selection "^1.4.2"
     d3-shape "^1.3.7"
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/scatter-plot@^8.0.0":
-  version "8.0.0"
-  resolved "https://registry.npmjs.org/@visa/scatter-plot/-/scatter-plot-8.0.0.tgz#187b3ddf55d6149a47f39d7de65fd05eb0353d49"
-  integrity sha512-LYJtaHowO1SfEtIe2YpujskwvMieM5Y6mWq/rB8QSzWBrJCOaQymWS6Z6z6Lu0LHPv04qdHtA8XJvtIatCGfCg==
+"@visa/scatter-plot@^8.0.1":
+  version "8.0.2"
+  resolved "https://registry.yarnpkg.com/@visa/scatter-plot/-/scatter-plot-8.0.2.tgz#e4e7516c7e9e3f54e42fb71dbf58993c8be8c795"
+  integrity sha512-6zOBo/ZBTutKHQ+0uL+rkTTDbu+Wdn+ntZx9rSsXQnKwd4Sxu5ERPSvmU0WKqprW7wEyRzF5iC6XMWV9iDVagg==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-collection "^1.0.7"
     d3-scale "^2.2.2"
@@ -199,15 +204,15 @@
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/stacked-bar-chart@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.npmjs.org/@visa/stacked-bar-chart/-/stacked-bar-chart-7.0.0.tgz#21a7359801f44ddb725766e500c2933a6bdab03d"
-  integrity sha512-DxwatqJFNQQkJAjAitFw/okWUrT0glL0CJVktTZwh2/1VXdd4R/fX0NDvZIOyuK5P0iX42d4Raa1cRg09/jw8w==
+"@visa/stacked-bar-chart@^7.0.1":
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/@visa/stacked-bar-chart/-/stacked-bar-chart-7.1.0.tgz#c32a56e6e69a7e9501ab69a3c388b245f0337a20"
+  integrity sha512-kqfvoZfpZZTX/rwzR8dCtlSdLuId6ZhVQu+ZX3liYZ+2HbJclC7MPWlM5rbY2DccaPpL+Zzh5L1Tvt3zpsjxLA==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-collection "^1.0.7"
     d3-scale "^2.2.2"
@@ -215,19 +220,19 @@
     d3-transition "1.1.3"
     uuid "8.3.2"
 
-"@visa/visa-charts-data-table@^3.0.0":
-  version "3.0.0"
-  resolved "https://registry.npmjs.org/@visa/visa-charts-data-table/-/visa-charts-data-table-3.0.0.tgz#04433e068100108b0317d8bd2420506c25c85cf2"
-  integrity sha512-kjX/yxrDP4a82s3A1UrHjHSFfDG4Mfi3hTuf1+U5qL63y0Z7iePw93Ysy7+ZiJVEtbB375fvJRhWtQ3o9GSFbQ==
+"@visa/visa-charts-data-table@^3.0.1", "@visa/visa-charts-data-table@^3.0.2":
+  version "3.0.2"
+  resolved "https://registry.yarnpkg.com/@visa/visa-charts-data-table/-/visa-charts-data-table-3.0.2.tgz#20ef075d520ab21939c7819f92f718df43dd38d1"
+  integrity sha512-idt6V7TmapUu62ewwDgSEI6aCkTYitNuw48SkfpF3yYSoT1YqOwHnvF8AZb92qP/lrWPmQP4ClXIx2z38B5p2g==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-selection "^1.4.2"
 
-"@visa/visa-charts-utils@^5.4.0":
-  version "5.4.0"
-  resolved "https://registry.npmjs.org/@visa/visa-charts-utils/-/visa-charts-utils-5.4.0.tgz#f8435300cdaaf0484ec7caa7d1a74e428032fff9"
-  integrity sha512-m74MMV/ePQPMjW2ytvEl1F/pMF5T/1DmnzjHv7sfHCUHVzJEiYE0IrXmbG7uEOSZ4sva22uNvBoKX04UKo9c+g==
+"@visa/visa-charts-utils@^5.4.1", "@visa/visa-charts-utils@^5.5.0":
+  version "5.5.0"
+  resolved "https://registry.yarnpkg.com/@visa/visa-charts-utils/-/visa-charts-utils-5.5.0.tgz#2b785554e76cc3f7ad5b94f0fd508a5391869825"
+  integrity sha512-6tVpSjVHY30QePk9llsVpVpnij1hxNqWpqpoxIQk/JdYlJKE0OR0pUeupMkhS/sChWkv6o+KvsI5ZEjla/1fog==
   dependencies:
     d3 "^4.13.0"
     d3-axis "^1.0.12"
@@ -241,19 +246,19 @@
     d3-time-format "^2.3.0"
     d3-transition "1.1.3"
     deep-keys "^0.5.0"
-    i18next "23.5.1"
+    i18next "25.3.4"
     vega-canvas "1.2.6"
     yup "^0.30.0"
 
-"@visa/world-map@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.npmjs.org/@visa/world-map/-/world-map-7.0.0.tgz#fb90dcfd1f3fb8e317765de9a0a4dc9113e31db9"
-  integrity sha512-eaSx0mVHjMm3N3+aX7Ypx4iEDlOaSUHBbbgY+2DuKTVBiwSEN8dHHGShlZ3BvJAk2rNugAJAjU3Fp+CtzF+gmw==
+"@visa/world-map@^7.0.1":
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/@visa/world-map/-/world-map-7.1.0.tgz#b620a78d2c178889cdfa6a406c9ec64e73cc54d6"
+  integrity sha512-QcB+o2ZZ41Da4acWLFp23yZJTsa29jVWVz4rlkbB02HAVpcy/K8QyRH0cdOqonEjbLYTVBEPxLMrwSsYHatG9g==
   dependencies:
-    "@visa/charts-types" "^0.6.4"
-    "@visa/keyboard-instructions" "^2.0.0"
-    "@visa/visa-charts-data-table" "^3.0.0"
-    "@visa/visa-charts-utils" "^5.4.0"
+    "@visa/charts-types" "^0.6.6"
+    "@visa/keyboard-instructions" "^2.1.0"
+    "@visa/visa-charts-data-table" "^3.0.2"
+    "@visa/visa-charts-utils" "^5.5.0"
     d3-array "^3.2.4"
     d3-collection "^1.0.7"
     d3-color "^3.1.0"
@@ -292,10 +297,10 @@ balanced-match@^1.0.0:
   resolved "https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz#e83e3a7e3f300b34cb9d87f615fa0cbf357690ee"
   integrity sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==
 
-brace-expansion@^2.0.1:
-  version "2.0.1"
-  resolved "https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.0.1.tgz#1edc459e0f0c548486ecf9fc99f2221364b9a0ae"
-  integrity sha512-XnAIvQ8eM+kC6aULx6wuQiwVsnzsi9d3WxzV3FpWTGA19F621kwdbsAcFKXgKUHZWsy+mY6iL1sHTxWEFCytDA==
+brace-expansion@^2.0.2:
+  version "2.0.3"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-2.0.3.tgz#0493338bdd58e319b1039c67cf7ee439892c01d9"
+  integrity sha512-MCV/fYJEbqx68aE58kv2cA/kiky1G8vux3OR6/jbS+jIMe/6fJWa0DTzJU7dqijOWYwHi1t29FlfYI9uytqlpA==
   dependencies:
     balanced-match "^1.0.0"
 
@@ -850,12 +855,12 @@ hasown@^2.0.0:
   dependencies:
     function-bind "^1.1.2"
 
-i18next@23.5.1:
-  version "23.5.1"
-  resolved "https://registry.npmjs.org/i18next/-/i18next-23.5.1.tgz#7f7c35ffaa907618d9489f106d5006b09fbca3d3"
-  integrity sha512-JelYzcaCoFDaa+Ysbfz2JsGAKkrHiMG6S61+HLBUEIPaF40WMwW9hCPymlQGrP+wWawKxKPuSuD71WZscCsWHg==
+i18next@25.3.4:
+  version "25.3.4"
+  resolved "https://registry.yarnpkg.com/i18next/-/i18next-25.3.4.tgz#402ba1e72c1675679df962e47cff2cb1966a835c"
+  integrity sha512-AHklEYFLiRRxW1Cb6zE9lfnEtYvsydRC8nRS3RSKGX3zCqZ8nLZwMaUsrb80YuccPNv2RNokDL8LkTNnp+6mDw==
   dependencies:
-    "@babel/runtime" "^7.22.5"
+    "@babel/runtime" "^7.27.6"
 
 iconv-lite@0.4:
   version "0.4.24"
@@ -896,14 +901,14 @@ jackspeak@^3.1.2:
     "@pkgjs/parseargs" "^0.11.0"
 
 lodash-es@^4.17.11:
-  version "4.17.21"
-  resolved "https://registry.npmjs.org/lodash-es/-/lodash-es-4.17.21.tgz#43e626c46e6591b7750beb2b50117390c609e3ee"
-  integrity sha512-mKnC+QJ9pWVzv+C4/U3rRsHapFfHvQFoFB92e52xeyGMcX6/OlIl78je1u8vePzYZSkkogMPJ2yjxxsb89cxyw==
+  version "4.18.1"
+  resolved "https://registry.yarnpkg.com/lodash-es/-/lodash-es-4.18.1.tgz#b962eeb80d9d983a900bf342961fb7418ca10b1d"
+  integrity sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==
 
 lodash@^4.17.20:
-  version "4.17.21"
-  resolved "https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz#679591c564c3bffaae8454cf0b3df370c3d6911c"
-  integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+  version "4.18.1"
+  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.18.1.tgz#ff2b66c1f6326d59513de2407bf881439812771c"
+  integrity sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==
 
 lru-cache@^10.2.0:
   version "10.4.3"
@@ -911,11 +916,11 @@ lru-cache@^10.2.0:
   integrity sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==
 
 minimatch@^9.0.4:
-  version "9.0.5"
-  resolved "https://registry.npmjs.org/minimatch/-/minimatch-9.0.5.tgz#d74f9dd6b57d83d8e98cfb82133b03978bc929e5"
-  integrity sha512-G6T0ZX48xgozx7587koeX9Ys2NYy6Gmv//P89sEte9V9whIapMNF4idKxnW2QtCcLiTWlb/wfCabAtAFWhhBow==
+  version "9.0.9"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-9.0.9.tgz#9b0cb9fcb78087f6fd7eababe2511c4d3d60574e"
+  integrity sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==
   dependencies:
-    brace-expansion "^2.0.1"
+    brace-expansion "^2.0.2"
 
 "minipass@^5.0.0 || ^6.0.2 || ^7.0.0", minipass@^7.1.2:
   version "7.1.2"
